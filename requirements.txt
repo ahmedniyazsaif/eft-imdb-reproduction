@@ -1,0 +1,10 @@
+numpy==2.2.6
+scikit-learn==1.7.2
+pandas
+matplotlib
+torch
+transformers==5.22.1
+datasets==4.8.5
+huggingface-hub>=1.32,<2
+pyarrow>=21,<24
+fsspec==2025.12.0
